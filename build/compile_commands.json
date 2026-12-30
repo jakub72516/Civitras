@@ -1,0 +1,254 @@
+[
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/core/json.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/json.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/json.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/core/json.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/core/hash.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/hash.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/hash.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/core/hash.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/core/random.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/random.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/random.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/core/random.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/core/event_kernel.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/event_kernel.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/event_kernel.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/core/event_kernel.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/core/engine.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/engine.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/engine.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/core/engine.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/core/invariants.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/invariants.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/core/invariants.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/core/invariants.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/world/world.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/world/world.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/world/world.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/world/world.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/events/domain_events.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/events/domain_events.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/events/domain_events.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/events/domain_events.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/metrics/metrics.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/metrics/metrics.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/metrics/metrics.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/metrics/metrics.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/agents/agents.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/agents/agents.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/agents/agents.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/agents/agents.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/mobility/mobility.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/mobility/mobility.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/mobility/mobility.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/mobility/mobility.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/economy/economy.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/economy/economy.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/economy/economy.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/economy/economy.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/services/services.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/services/services.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/services/services.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/services/services.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/environment/environment.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/environment/environment.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/environment/environment.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/environment/environment.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/policies/policies.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/policies/policies.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/policies/policies.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/policies/policies.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/plugins/plugin_manager.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/plugins/plugin_manager.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/plugins/plugin_manager.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/plugins/plugin_manager.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/engine/persistence/persistence.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/engine/persistence/persistence.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/engine/persistence/persistence.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/engine/persistence/persistence.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/compute/cpu/cpu_backend.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/compute/cpu/cpu_backend.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/compute/cpu/cpu_backend.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/compute/cpu/cpu_backend.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/formats/io.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/formats/io.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/formats/io.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/formats/io.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/formats/city-schema/city_schema.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/formats/city-schema/city_schema.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/formats/city-schema/city_schema.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/formats/city-schema/city_schema.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/formats/scenario-schema/scenario_schema.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/formats/scenario-schema/scenario_schema.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/formats/scenario-schema/scenario_schema.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/formats/scenario-schema/scenario_schema.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/formats/result-schema/result_schema.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/formats/result-schema/result_schema.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/formats/result-schema/result_schema.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/formats/result-schema/result_schema.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_engine.dir/compute/cpu/cuda_stub.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/compute/cpu/cuda_stub.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/compute/cpu/cuda_stub.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_engine.dir/compute/cpu/cuda_stub.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_distributed.dir/distributed/partitioning/partitioning.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/partitioning/partitioning.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/partitioning/partitioning.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_distributed.dir/distributed/partitioning/partitioning.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_distributed.dir/distributed/recovery/recovery.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/recovery/recovery.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/recovery/recovery.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_distributed.dir/distributed/recovery/recovery.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_distributed.dir/distributed/transport/protocol.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/transport/protocol.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/transport/protocol.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_distributed.dir/distributed/transport/protocol.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_distributed.dir/distributed/transport/worker_client.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/transport/worker_client.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/transport/worker_client.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_distributed.dir/distributed/transport/worker_client.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_distributed.dir/distributed/transport/worker_server.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/transport/worker_server.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/transport/worker_server.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_distributed.dir/distributed/transport/worker_server.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_distributed.dir/distributed/transport/distributed_backend.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/transport/distributed_backend.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/distributed/transport/distributed_backend.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_distributed.dir/distributed/transport/distributed_backend.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas_host.dir/apps/common/sim_host.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/apps/common/sim_host.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/apps/common/sim_host.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_host.dir/apps/common/sim_host.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas-cli.dir/apps/civitas-cli/main.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/apps/civitas-cli/main.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/apps/civitas-cli/main.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas-cli.dir/apps/civitas-cli/main.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_SOURCE_WEB_DIR=\\\"/home/jakub/Dokumenty/portfolio/Citras/civitas/apps/civitas-viewer/web\\\" -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/civitas-viewer.dir/apps/civitas-viewer/main.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/apps/civitas-viewer/main.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/apps/civitas-viewer/main.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas-viewer.dir/apps/civitas-viewer/main.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -Dcivitas_plugin_green_advisor_EXPORTS -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -fPIC -o CMakeFiles/civitas_plugin_green_advisor.dir/examples/plugins/green_advisor.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/examples/plugins/green_advisor.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/examples/plugins/green_advisor.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/CMakeFiles/civitas_plugin_green_advisor.dir/examples/plugins/green_advisor.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_SOURCE_DIR=\\\"/home/jakub/Dokumenty/portfolio/Citras/civitas/tests/..\\\" -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o tests/CMakeFiles/civitas_test_core.dir/test_core.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_core.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_core.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/tests/CMakeFiles/civitas_test_core.dir/test_core.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o tests/CMakeFiles/civitas_test_formats.dir/test_formats.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_formats.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_formats.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/tests/CMakeFiles/civitas_test_formats.dir/test_formats.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o tests/CMakeFiles/civitas_test_simulation.dir/test_simulation.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_simulation.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_simulation.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/tests/CMakeFiles/civitas_test_simulation.dir/test_simulation.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o tests/CMakeFiles/civitas_test_compute.dir/test_compute.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_compute.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_compute.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/tests/CMakeFiles/civitas_test_compute.dir/test_compute.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o tests/CMakeFiles/civitas_test_distributed.dir/test_distributed.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_distributed.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_distributed.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/tests/CMakeFiles/civitas_test_distributed.dir/test_distributed.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_TEST_PLUGIN_PATH=\\\"/home/jakub/Dokumenty/portfolio/Citras/civitas/build/plugins/libgreen_advisor.so\\\" -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o tests/CMakeFiles/civitas_test_plugins.dir/test_plugins.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_plugins.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/tests/test_plugins.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/tests/CMakeFiles/civitas_test_plugins.dir/test_plugins.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas/benchmarks/.. -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o benchmarks/CMakeFiles/civitas_bench_sim.dir/bench_sim_throughput.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/benchmarks/bench_sim_throughput.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/benchmarks/bench_sim_throughput.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/benchmarks/CMakeFiles/civitas_bench_sim.dir/bench_sim_throughput.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas/benchmarks/.. -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o benchmarks/CMakeFiles/civitas_bench_determinism.dir/bench_determinism.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/benchmarks/bench_determinism.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/benchmarks/bench_determinism.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/benchmarks/CMakeFiles/civitas_bench_determinism.dir/bench_determinism.cpp.o"
+},
+{
+  "directory": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build",
+  "command": "/usr/bin/c++ -DCIVITAS_VERSION=\\\"1.0.0\\\" -I/home/jakub/Dokumenty/portfolio/Citras/civitas/benchmarks/.. -I/home/jakub/Dokumenty/portfolio/Citras/civitas -O2 -g -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic -o benchmarks/CMakeFiles/civitas_bench_distributed.dir/bench_distributed.cpp.o -c /home/jakub/Dokumenty/portfolio/Citras/civitas/benchmarks/bench_distributed.cpp",
+  "file": "/home/jakub/Dokumenty/portfolio/Citras/civitas/benchmarks/bench_distributed.cpp",
+  "output": "/home/jakub/Dokumenty/portfolio/Citras/civitas/build/benchmarks/CMakeFiles/civitas_bench_distributed.dir/bench_distributed.cpp.o"
+}
+]

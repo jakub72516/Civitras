@@ -1,0 +1,87 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://civitas.example/schemas/civitas.scenario/v1.json",
+  "title": "Civitas scenario",
+  "description": "Overlay applied on top of a civitas.city/v1 project: policy presets, scheduled events, RFC 6901-style override ops and optional parameter sweeps.",
+  "type": "object",
+  "required": ["schema"],
+  "additionalProperties": true,
+  "properties": {
+    "schema": {
+      "type": "string",
+      "enum": ["civitas.scenario/v1"],
+      "description": "Missing schema is an error at /schema."
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "description": { "type": "string" },
+    "policies": {
+      "type": "object",
+      "additionalProperties": { "type": "number" },
+      "description": "Policy levers applied on top of the project's policies."
+    },
+    "scheduled_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["at_minute", "type"],
+        "properties": {
+          "at_minute": { "type": "integer", "minimum": 0 },
+          "type": { "type": "string", "minLength": 1 },
+          "data": { "type": "object" },
+          "priority": { "type": "integer" }
+        }
+      }
+    },
+    "overrides": {
+      "type": "array",
+      "description": "RFC 6901-style ops evaluated in order; paths escape '~' as ~0 and '/' as ~1. Diagnostics report at /overrides/<i>/op, /overrides/<i>/path, /overrides/<i>/value.",
+      "items": {
+        "type": "object",
+        "required": ["op", "path"],
+        "properties": {
+          "op": {
+            "type": "string",
+            "enum": ["set", "add", "replace", "remove", "append", "merge"]
+          },
+          "path": { "type": "string", "minLength": 1 },
+          "value": {}
+        }
+      }
+    },
+    "sweep": {
+      "type": "object",
+      "description": "Either 'parameters' (cartesian product, max 10000 combinations) or 'variants'. Base variant is named '<scenario> [base]'; swept variants '<scenario> [<name>=<value>,...]'.",
+      "additionalProperties": false,
+      "properties": {
+        "parameters": {
+          "type": "object",
+          "maxProperties": 10,
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1,
+            "items": {}
+          }
+        },
+        "variants": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["name"],
+            "additionalProperties": true,
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "policies": { "type": "object" },
+              "overrides": { "type": "array" }
+            }
+          }
+        },
+        "include_base": { "type": "boolean" }
+      },
+      "anyOf": [
+        { "required": ["parameters"] },
+        { "required": ["variants"] }
+      ]
+    }
+  }
+}

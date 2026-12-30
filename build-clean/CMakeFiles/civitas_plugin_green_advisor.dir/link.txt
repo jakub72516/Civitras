@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O2 -g -DNDEBUG -shared -Wl,--dependency-file=CMakeFiles/civitas_plugin_green_advisor.dir/link.d  -o plugins/libgreen_advisor.so CMakeFiles/civitas_plugin_green_advisor.dir/examples/plugins/green_advisor.cpp.o

@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://civitas.example/schemas/civitas.result/v1.json",
+  "title": "Civitas run result",
+  "description": "Export format (civitas.result/v1) produced by 'civitas export <run-dir> --format result'. Mirrors the run manifest's result block plus the configuration needed to reproduce the run.",
+  "type": "object",
+  "required": ["format"],
+  "additionalProperties": true,
+  "properties": {
+    "format": {
+      "type": "string",
+      "enum": ["civitas.result/v1"]
+    },
+    "engine": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "version": { "type": "string" }
+      }
+    },
+    "state_format_version": { "type": "string" },
+    "run_id": { "type": "string" },
+    "project": { "type": "object" },
+    "scenario": {},
+    "settings": {
+      "type": "object",
+      "properties": {
+        "seed": { "type": "integer", "minimum": 0 },
+        "end_minute": { "type": "integer" },
+        "backend": { "type": "string" },
+        "metric_every_minutes": { "type": "integer" },
+        "snapshot_every_minutes": { "type": "integer" }
+      }
+    },
+    "compute": {
+      "type": "object",
+      "description": "DeviceInfo of the backend that actually executed (requested vs active backend, fallback flags, tolerances).",
+      "properties": {
+        "requested_backend": { "type": "string" },
+        "active_backend": { "type": "string" },
+        "device_name": { "type": "string" },
+        "cuda_compiled": { "type": "boolean" },
+        "fallback_used": { "type": "boolean" },
+        "fallback_reason": { "type": "string" },
+        "environment_abs_tolerance": { "type": "number" },
+        "agent_scores_exact": { "type": "boolean" }
+      }
+    },
+    "plugins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "version": { "type": "string" },
+          "sha256": { "type": "string" },
+          "path": { "type": "string" }
+        }
+      }
+    },
+    "result": {
+      "type": "object",
+      "properties": {
+        "final_state_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "SHA-256 of the canonicalized final state body."
+        },
+        "final_sim_time": { "type": "integer", "minimum": 0 },
+        "invariant_checks": { "type": "integer", "minimum": 0 },
+        "invariant_violations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "check": { "type": "string" },
+              "detail": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "description": "Latest metric sample (sim_time, population, mode shares, aqi, policies, state_hash, ...)."
+    },
+    "lineage": {
+      "type": "object",
+      "description": "Present for branches: branch_from_time, generation, source checkpoint reference."
+    }
+  }
+}

@@ -1,0 +1,1700 @@
+{
+  "description": "Gridtown wired with the example green_advisor plugin, its funding event and an air-quality-driven policy hook.",
+  "name": "Green Advisor Town",
+  "network": {
+    "edges": [
+      {
+        "capacity_vph": 1400.0,
+        "from": "n0",
+        "id": "eh-0-0-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n1"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n1",
+        "id": "eh-0-0-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n0"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n0",
+        "id": "ev-0-0-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n6"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n6",
+        "id": "ev-0-0-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n0"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n1",
+        "id": "eh-0-1-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n2"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n2",
+        "id": "eh-0-1-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n1"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n1",
+        "id": "ev-0-1-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n7"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n7",
+        "id": "ev-0-1-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n1"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n2",
+        "id": "eh-0-2-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n3"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n3",
+        "id": "eh-0-2-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n2"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n2",
+        "id": "ev-0-2-0",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n8"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n8",
+        "id": "ev-0-2-1",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n2"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n3",
+        "id": "eh-0-3-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n4"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n4",
+        "id": "eh-0-3-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n3"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n3",
+        "id": "ev-0-3-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n9"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n9",
+        "id": "ev-0-3-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n3"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n4",
+        "id": "eh-0-4-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n5"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n5",
+        "id": "eh-0-4-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n4"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n4",
+        "id": "ev-0-4-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n10"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n10",
+        "id": "ev-0-4-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n4"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n5",
+        "id": "ev-0-5-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n11"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n11",
+        "id": "ev-0-5-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n5"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n6",
+        "id": "eh-1-0-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n7"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n7",
+        "id": "eh-1-0-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n6"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n6",
+        "id": "ev-1-0-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n12"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n12",
+        "id": "ev-1-0-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n6"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n7",
+        "id": "eh-1-1-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n8"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n8",
+        "id": "eh-1-1-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n7"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n7",
+        "id": "ev-1-1-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n13"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n13",
+        "id": "ev-1-1-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n7"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n8",
+        "id": "eh-1-2-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n9"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n9",
+        "id": "eh-1-2-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n8"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n8",
+        "id": "ev-1-2-0",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n14"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n14",
+        "id": "ev-1-2-1",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n8"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n9",
+        "id": "eh-1-3-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n10"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n10",
+        "id": "eh-1-3-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n9"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n9",
+        "id": "ev-1-3-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n15"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n15",
+        "id": "ev-1-3-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n9"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n10",
+        "id": "eh-1-4-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n11"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n11",
+        "id": "eh-1-4-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n10"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n10",
+        "id": "ev-1-4-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n16"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n16",
+        "id": "ev-1-4-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n10"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n11",
+        "id": "ev-1-5-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n17"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n17",
+        "id": "ev-1-5-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n11"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n12",
+        "id": "eh-2-0-0",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n13"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n13",
+        "id": "eh-2-0-1",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n12"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n12",
+        "id": "ev-2-0-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n18"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n18",
+        "id": "ev-2-0-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n12"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n13",
+        "id": "eh-2-1-0",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n14"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n14",
+        "id": "eh-2-1-1",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n13"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n13",
+        "id": "ev-2-1-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n19"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n19",
+        "id": "ev-2-1-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n13"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n14",
+        "id": "eh-2-2-0",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n15"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n15",
+        "id": "eh-2-2-1",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n14"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n14",
+        "id": "ev-2-2-0",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n20"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n20",
+        "id": "ev-2-2-1",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n14"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n15",
+        "id": "eh-2-3-0",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n16"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n16",
+        "id": "eh-2-3-1",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n15"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n15",
+        "id": "ev-2-3-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n21"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n21",
+        "id": "ev-2-3-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n15"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n16",
+        "id": "eh-2-4-0",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n17"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n17",
+        "id": "eh-2-4-1",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n16"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n16",
+        "id": "ev-2-4-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n22"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n22",
+        "id": "ev-2-4-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n16"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n17",
+        "id": "ev-2-5-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n23"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n23",
+        "id": "ev-2-5-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n17"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n18",
+        "id": "eh-3-0-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n19"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n19",
+        "id": "eh-3-0-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n18"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n18",
+        "id": "ev-3-0-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n24"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n24",
+        "id": "ev-3-0-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n18"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n19",
+        "id": "eh-3-1-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n20"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n20",
+        "id": "eh-3-1-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n19"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n19",
+        "id": "ev-3-1-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n25"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n25",
+        "id": "ev-3-1-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n19"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n20",
+        "id": "eh-3-2-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n21"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n21",
+        "id": "eh-3-2-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n20"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n20",
+        "id": "ev-3-2-0",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n26"
+      },
+      {
+        "capacity_vph": 2800.0,
+        "from": "n26",
+        "id": "ev-3-2-1",
+        "kind": "road",
+        "lanes": 4,
+        "speed_kph": 50.0,
+        "to": "n20"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n21",
+        "id": "eh-3-3-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n22"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n22",
+        "id": "eh-3-3-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n21"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n21",
+        "id": "ev-3-3-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n27"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n27",
+        "id": "ev-3-3-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n21"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n22",
+        "id": "eh-3-4-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n23"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n23",
+        "id": "eh-3-4-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n22"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n22",
+        "id": "ev-3-4-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n28"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n28",
+        "id": "ev-3-4-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n22"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n23",
+        "id": "ev-3-5-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n29"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n29",
+        "id": "ev-3-5-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n23"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n24",
+        "id": "eh-4-0-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n25"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n25",
+        "id": "eh-4-0-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n24"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n25",
+        "id": "eh-4-1-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n26"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n26",
+        "id": "eh-4-1-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n25"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n26",
+        "id": "eh-4-2-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n27"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n27",
+        "id": "eh-4-2-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n26"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n27",
+        "id": "eh-4-3-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n28"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n28",
+        "id": "eh-4-3-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n27"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n28",
+        "id": "eh-4-4-0",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n29"
+      },
+      {
+        "capacity_vph": 1400.0,
+        "from": "n29",
+        "id": "eh-4-4-1",
+        "kind": "road",
+        "lanes": 2,
+        "speed_kph": 40.0,
+        "to": "n28"
+      },
+      {
+        "from": "n22",
+        "id": "ep-park-0",
+        "kind": "pedestrian",
+        "to": "n28"
+      },
+      {
+        "from": "n28",
+        "id": "ep-park-1",
+        "kind": "pedestrian",
+        "to": "n22"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "signalized": true,
+        "x": 200.0,
+        "y": 200.0
+      },
+      {
+        "id": "n1",
+        "signalized": false,
+        "x": 700.0,
+        "y": 200.0
+      },
+      {
+        "id": "n2",
+        "signalized": false,
+        "x": 1200.0,
+        "y": 200.0
+      },
+      {
+        "id": "n3",
+        "signalized": true,
+        "x": 1700.0,
+        "y": 200.0
+      },
+      {
+        "id": "n4",
+        "signalized": false,
+        "x": 2200.0,
+        "y": 200.0
+      },
+      {
+        "id": "n5",
+        "signalized": false,
+        "x": 2700.0,
+        "y": 200.0
+      },
+      {
+        "id": "n6",
+        "signalized": false,
+        "x": 200.0,
+        "y": 600.0
+      },
+      {
+        "id": "n7",
+        "signalized": false,
+        "x": 700.0,
+        "y": 600.0
+      },
+      {
+        "id": "n8",
+        "signalized": true,
+        "x": 1200.0,
+        "y": 600.0
+      },
+      {
+        "id": "n9",
+        "signalized": false,
+        "x": 1700.0,
+        "y": 600.0
+      },
+      {
+        "id": "n10",
+        "signalized": false,
+        "x": 2200.0,
+        "y": 600.0
+      },
+      {
+        "id": "n11",
+        "signalized": true,
+        "x": 2700.0,
+        "y": 600.0
+      },
+      {
+        "id": "n12",
+        "signalized": false,
+        "x": 200.0,
+        "y": 1000.0
+      },
+      {
+        "id": "n13",
+        "signalized": true,
+        "x": 700.0,
+        "y": 1000.0
+      },
+      {
+        "id": "n14",
+        "signalized": false,
+        "x": 1200.0,
+        "y": 1000.0
+      },
+      {
+        "id": "n15",
+        "signalized": false,
+        "x": 1700.0,
+        "y": 1000.0
+      },
+      {
+        "id": "n16",
+        "signalized": true,
+        "x": 2200.0,
+        "y": 1000.0
+      },
+      {
+        "id": "n17",
+        "signalized": false,
+        "x": 2700.0,
+        "y": 1000.0
+      },
+      {
+        "id": "n18",
+        "signalized": true,
+        "x": 200.0,
+        "y": 1400.0
+      },
+      {
+        "id": "n19",
+        "signalized": false,
+        "x": 700.0,
+        "y": 1400.0
+      },
+      {
+        "id": "n20",
+        "signalized": false,
+        "x": 1200.0,
+        "y": 1400.0
+      },
+      {
+        "id": "n21",
+        "signalized": true,
+        "x": 1700.0,
+        "y": 1400.0
+      },
+      {
+        "id": "n22",
+        "signalized": false,
+        "x": 2200.0,
+        "y": 1400.0
+      },
+      {
+        "id": "n23",
+        "signalized": false,
+        "x": 2700.0,
+        "y": 1400.0
+      },
+      {
+        "id": "n24",
+        "signalized": false,
+        "x": 200.0,
+        "y": 1800.0
+      },
+      {
+        "id": "n25",
+        "signalized": false,
+        "x": 700.0,
+        "y": 1800.0
+      },
+      {
+        "id": "n26",
+        "signalized": true,
+        "x": 1200.0,
+        "y": 1800.0
+      },
+      {
+        "id": "n27",
+        "signalized": false,
+        "x": 1700.0,
+        "y": 1800.0
+      },
+      {
+        "id": "n28",
+        "signalized": false,
+        "x": 2200.0,
+        "y": 1800.0
+      },
+      {
+        "id": "n29",
+        "signalized": true,
+        "x": 2700.0,
+        "y": 1800.0
+      }
+    ],
+    "transit_lines": [
+      {
+        "capacity": 70.0,
+        "fare": 2.5,
+        "headway_min": 8.0,
+        "id": "bus-arterial",
+        "mode": "bus",
+        "name": "Arterial Bus 1",
+        "service_end": 1380,
+        "service_start": 300,
+        "speed_kph": 24.0,
+        "stops": [
+          "n12",
+          "n13",
+          "n14",
+          "n15",
+          "n16",
+          "n17"
+        ],
+        "subsidy_per_hour": 85.0,
+        "vehicles": 3
+      },
+      {
+        "capacity": 240.0,
+        "fare": 2.5,
+        "headway_min": 6.0,
+        "id": "rail-cross",
+        "mode": "rail",
+        "name": "Cross-town Rail",
+        "service_end": 1380,
+        "service_start": 300,
+        "speed_kph": 36.0,
+        "stops": [
+          "n2",
+          "n8",
+          "n14",
+          "n20",
+          "n26"
+        ],
+        "subsidy_per_hour": 160.0,
+        "vehicles": 2
+      }
+    ]
+  },
+  "parcels": [
+    {
+      "building_type": "industrial",
+      "density": 1.2,
+      "floors": 2,
+      "green_ratio": 0.15,
+      "id": "b0-0",
+      "jobs": {
+        "industrial": 160
+      },
+      "name": "Works 1-1",
+      "neighborhood": "Southside",
+      "rect": [
+        265.0,
+        265.0,
+        370.0,
+        270.0
+      ],
+      "zone": "industrial"
+    },
+    {
+      "building_type": "industrial",
+      "density": 1.2,
+      "floors": 2,
+      "green_ratio": 0.15,
+      "id": "b0-1",
+      "jobs": {
+        "industrial": 120
+      },
+      "name": "Works 1-2",
+      "neighborhood": "Southside",
+      "rect": [
+        765.0,
+        265.0,
+        370.0,
+        270.0
+      ],
+      "zone": "industrial"
+    },
+    {
+      "building_type": "house",
+      "density": 1.3,
+      "floors": 2,
+      "green_ratio": 0.35,
+      "id": "b0-2",
+      "name": "Homes 1-3",
+      "neighborhood": "Southside",
+      "rect": [
+        1265.0,
+        265.0,
+        370.0,
+        270.0
+      ],
+      "units": 60,
+      "zone": "residential"
+    },
+    {
+      "building_type": "house",
+      "density": 1.3,
+      "floors": 2,
+      "green_ratio": 0.35,
+      "id": "b0-3",
+      "name": "Homes 1-4",
+      "neighborhood": "Southside",
+      "rect": [
+        1765.0,
+        265.0,
+        370.0,
+        270.0
+      ],
+      "units": 60,
+      "zone": "residential"
+    },
+    {
+      "building_type": "park",
+      "density": 0.5,
+      "floors": 1,
+      "green_ratio": 0.85,
+      "id": "b0-4",
+      "name": "Park 1-5",
+      "neighborhood": "Southside",
+      "rect": [
+        2265.0,
+        265.0,
+        370.0,
+        270.0
+      ],
+      "units": 0,
+      "zone": "park"
+    },
+    {
+      "building_type": "house",
+      "density": 1.3,
+      "floors": 2,
+      "green_ratio": 0.35,
+      "id": "b1-0",
+      "name": "Homes 2-1",
+      "neighborhood": "Southside",
+      "rect": [
+        265.0,
+        665.0,
+        370.0,
+        270.0
+      ],
+      "units": 60,
+      "zone": "residential"
+    },
+    {
+      "building_type": "commercial",
+      "density": 2.4,
+      "floors": 6,
+      "green_ratio": 0.15,
+      "id": "b1-1",
+      "jobs": {
+        "office": 180,
+        "retail": 220
+      },
+      "name": "Market 2-2",
+      "neighborhood": "Southside",
+      "rect": [
+        765.0,
+        665.0,
+        370.0,
+        270.0
+      ],
+      "zone": "commercial"
+    },
+    {
+      "building_type": "commercial",
+      "density": 2.4,
+      "floors": 6,
+      "green_ratio": 0.15,
+      "id": "b1-2",
+      "jobs": {
+        "office": 260,
+        "retail": 140
+      },
+      "name": "Market 2-3",
+      "neighborhood": "Southside",
+      "rect": [
+        1265.0,
+        665.0,
+        370.0,
+        270.0
+      ],
+      "zone": "commercial"
+    },
+    {
+      "building_type": "mixed_use",
+      "density": 2.2,
+      "floors": 5,
+      "green_ratio": 0.15,
+      "id": "b1-3",
+      "jobs": {
+        "civic": 20,
+        "office": 160,
+        "retail": 110
+      },
+      "name": "Midtown 2-4",
+      "neighborhood": "Southside",
+      "rect": [
+        1765.0,
+        665.0,
+        370.0,
+        270.0
+      ],
+      "units": 120,
+      "zone": "mixed"
+    },
+    {
+      "building_type": "house",
+      "density": 1.3,
+      "floors": 2,
+      "green_ratio": 0.35,
+      "id": "b1-4",
+      "name": "Homes 2-5",
+      "neighborhood": "Southside",
+      "rect": [
+        2265.0,
+        665.0,
+        370.0,
+        270.0
+      ],
+      "units": 60,
+      "zone": "residential"
+    },
+    {
+      "building_type": "house",
+      "density": 1.3,
+      "floors": 2,
+      "green_ratio": 0.35,
+      "id": "b2-0",
+      "name": "Homes 3-1",
+      "neighborhood": "Midtown",
+      "rect": [
+        265.0,
+        1065.0,
+        370.0,
+        270.0
+      ],
+      "units": 60,
+      "zone": "residential"
+    },
+    {
+      "building_type": "house",
+      "density": 1.3,
+      "floors": 2,
+      "green_ratio": 0.35,
+      "id": "b2-1",
+      "name": "Homes 3-2",
+      "neighborhood": "Midtown",
+      "rect": [
+        765.0,
+        1065.0,
+        370.0,
+        270.0
+      ],
+      "units": 60,
+      "zone": "residential"
+    },
+    {
+      "building_type": "civic",
+      "density": 1.0,
+      "floors": 3,
+      "green_ratio": 0.15,
+      "id": "b2-2",
+      "jobs": {
+        "civic": 170
+      },
+      "name": "Civic 3-3",
+      "neighborhood": "Midtown",
+      "rect": [
+        1265.0,
+        1065.0,
+        370.0,
+        270.0
+      ],
+      "zone": "civic"
+    },
+    {
+      "building_type": "commercial",
+      "density": 2.4,
+      "floors": 6,
+      "green_ratio": 0.15,
+      "id": "b2-3",
+      "jobs": {
+        "office": 260,
+        "retail": 140
+      },
+      "name": "Market 3-4",
+      "neighborhood": "Midtown",
+      "rect": [
+        1765.0,
+        1065.0,
+        370.0,
+        270.0
+      ],
+      "zone": "commercial"
+    },
+    {
+      "building_type": "house",
+      "density": 1.3,
+      "floors": 2,
+      "green_ratio": 0.35,
+      "id": "b2-4",
+      "name": "Homes 3-5",
+      "neighborhood": "Midtown",
+      "rect": [
+        2265.0,
+        1065.0,
+        370.0,
+        270.0
+      ],
+      "units": 60,
+      "zone": "residential"
+    },
+    {
+      "building_type": "park",
+      "density": 0.5,
+      "floors": 1,
+      "green_ratio": 0.85,
+      "id": "b3-0",
+      "name": "Park 4-1",
+      "neighborhood": "Northside",
+      "rect": [
+        265.0,
+        1465.0,
+        370.0,
+        270.0
+      ],
+      "units": 0,
+      "zone": "park"
+    },
+    {
+      "building_type": "apartment",
+      "density": 1.8,
+      "floors": 4,
+      "green_ratio": 0.35,
+      "id": "b3-1",
+      "name": "Homes 4-2",
+      "neighborhood": "Northside",
+      "rect": [
+        765.0,
+        1465.0,
+        370.0,
+        270.0
+      ],
+      "units": 90,
+      "zone": "residential"
+    },
+    {
+      "building_type": "apartment",
+      "density": 1.8,
+      "floors": 4,
+      "green_ratio": 0.35,
+      "id": "b3-2",
+      "name": "Homes 4-3",
+      "neighborhood": "Northside",
+      "rect": [
+        1265.0,
+        1465.0,
+        370.0,
+        270.0
+      ],
+      "units": 90,
+      "zone": "residential"
+    },
+    {
+      "building_type": "apartment",
+      "density": 1.8,
+      "floors": 4,
+      "green_ratio": 0.35,
+      "id": "b3-3",
+      "name": "Homes 4-4",
+      "neighborhood": "Northside",
+      "rect": [
+        1765.0,
+        1465.0,
+        370.0,
+        270.0
+      ],
+      "units": 90,
+      "zone": "residential"
+    },
+    {
+      "building_type": "park",
+      "density": 0.5,
+      "floors": 1,
+      "green_ratio": 0.85,
+      "id": "b3-4",
+      "name": "Park 4-5",
+      "neighborhood": "Northside",
+      "rect": [
+        2265.0,
+        1465.0,
+        370.0,
+        270.0
+      ],
+      "units": 0,
+      "zone": "park"
+    }
+  ],
+  "plugins": [
+    {
+      "config": {
+        "boost": 0.05,
+        "enabled": true,
+        "trigger_aqi": 20.0
+      },
+      "name": "green_advisor"
+    }
+  ],
+  "policies": {
+    "business_tax_rate": 0.15,
+    "congestion_charge": 0.0,
+    "green_infrastructure": 0.08,
+    "growth_cap": 0.05,
+    "income_tax_rate": 0.18,
+    "property_tax_rate": 0.012,
+    "rent_control_strength": 0.0,
+    "sales_tax_rate": 0.06,
+    "service_funding": 1.0,
+    "transit_fare": 2.5,
+    "transit_subsidy": 0.5
+  },
+  "run": {
+    "backend": "cpu",
+    "cadence": {
+      "economy": 60,
+      "environment": 60,
+      "mobility": 15,
+      "policies": 1440,
+      "population": 1440,
+      "services": 30
+    },
+    "duration_minutes": 2880,
+    "metric_every_minutes": 30,
+    "snapshot_every_minutes": 120
+  },
+  "scheduled_events": [
+    {
+      "at_minute": 420,
+      "data": {
+        "name": "green_infrastructure",
+        "value": 0.12
+      },
+      "type": "policy.change"
+    },
+    {
+      "at_minute": 480,
+      "data": {
+        "amount": 0.35
+      },
+      "type": "plugin.green_advisor.funding"
+    },
+    {
+      "at_minute": 900,
+      "data": {},
+      "type": "plugin.green_advisor.funding"
+    }
+  ],
+  "schema": "civitas.city/v1",
+  "seed": 20260101,
+  "services": [
+    {
+      "capacity": 9000,
+      "id": "svc-health-1",
+      "name": "Southside Clinic",
+      "operating_cost": 420.0,
+      "radius_m": 1500.0,
+      "type": "health",
+      "x": 1320.0,
+      "y": 720.0
+    },
+    {
+      "capacity": 14000,
+      "id": "svc-health-2",
+      "name": "Northside General Hospital",
+      "operating_cost": 680.0,
+      "radius_m": 1900.0,
+      "type": "health",
+      "x": 2420.0,
+      "y": 1480.0
+    },
+    {
+      "capacity": 7000,
+      "id": "svc-school-1",
+      "name": "Southside Primary & Secondary",
+      "operating_cost": 520.0,
+      "radius_m": 1700.0,
+      "type": "education",
+      "x": 2420.0,
+      "y": 720.0
+    },
+    {
+      "capacity": 7000,
+      "id": "svc-school-2",
+      "name": "Northside Academy",
+      "operating_cost": 520.0,
+      "radius_m": 1700.0,
+      "type": "education",
+      "x": 1220.0,
+      "y": 1500.0
+    },
+    {
+      "capacity": 700,
+      "id": "svc-emergency-1",
+      "name": "Central Fire & Rescue",
+      "operating_cost": 560.0,
+      "radius_m": 2400.0,
+      "type": "emergency",
+      "x": 1620.0,
+      "y": 1020.0
+    },
+    {
+      "capacity": 60000,
+      "id": "svc-waste-1",
+      "name": "Municipal Waste Depot",
+      "operating_cost": 410.0,
+      "radius_m": 3500.0,
+      "type": "waste",
+      "x": 720.0,
+      "y": 220.0
+    },
+    {
+      "capacity": 120000,
+      "id": "svc-water-1",
+      "name": "Water Treatment Works",
+      "operating_cost": 380.0,
+      "radius_m": 4200.0,
+      "type": "water",
+      "x": 180.0,
+      "y": 1880.0
+    },
+    {
+      "capacity": 48000,
+      "id": "svc-energy-1",
+      "name": "Grid Substation",
+      "operating_cost": 640.0,
+      "radius_m": 4200.0,
+      "type": "energy",
+      "x": 1200.0,
+      "y": 1820.0
+    },
+    {
+      "capacity": 90000,
+      "id": "svc-comms-1",
+      "name": "Fiber Exchange",
+      "operating_cost": 230.0,
+      "radius_m": 4200.0,
+      "type": "communications",
+      "x": 2200.0,
+      "y": 1020.0
+    }
+  ],
+  "start_datetime": "2026-03-02T00:00",
+  "start_minute_of_day": 0,
+  "terrain": {
+    "cell_size_m": 100.0,
+    "cols": 29,
+    "elevation": {
+      "base_m": 12.0,
+      "hill_amplitude": 2.5,
+      "hill_wavelength_m": 1400.0,
+      "noise_amplitude": 0.6,
+      "slope_x": 0.0012,
+      "slope_y": 0.0018,
+      "water_level_m": 6.0
+    },
+    "land_cover_default": "grass",
+    "land_cover_overrides": [
+      {
+        "cover": "forest",
+        "rect": [
+          2020.0,
+          1250.0,
+          420,
+          320
+        ]
+      },
+      {
+        "cover": "urban",
+        "rect": [
+          520.0,
+          850.0,
+          380,
+          300
+        ]
+      }
+    ],
+    "rows": 20,
+    "water_rects": [
+      [
+        0.0,
+        0.0,
+        160.0,
+        2000.0
+      ]
+    ]
+  },
+  "world": {
+    "car_ownership_rate": 0.55,
+    "climate": {
+      "base_cloud_cover": 0.28,
+      "base_rainfall_mm_per_day": 2.4,
+      "base_temperature_c": 16.0,
+      "base_wind_mps": 3.2,
+      "seasonal_offset_c": 0.0
+    },
+    "height_m": 2000.0,
+    "vacancy_rate": 0.07,
+    "width_m": 2900.0
+  }
+}

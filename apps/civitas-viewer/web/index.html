@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Civitas Viewer</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">C</div>
+      <div>
+        <div class="brand-title">Civitas</div>
+        <div class="brand-sub" id="engine-version">city simulation platform</div>
+      </div>
+    </div>
+
+    <section class="side-section">
+      <div class="section-head">
+        <h2>Runs</h2>
+        <button id="btn-refresh-runs" class="ghost small" title="Reload run list">Refresh</button>
+      </div>
+      <div id="run-list" class="run-list"><div class="muted">Loading…</div></div>
+    </section>
+
+    <section class="side-section">
+      <div class="section-head">
+        <h2>New run</h2>
+      </div>
+      <div class="row">
+        <label>City template
+          <select id="template-select"></select>
+        </label>
+        <label>Scenario template
+          <select id="scenario-template-select"><option value="">(none)</option></select>
+        </label>
+      </div>
+      <label>Project JSON
+        <textarea id="project-input" spellcheck="false" rows="7" placeholder="Paste a civitas.city/v1 project or pick a template"></textarea>
+      </label>
+      <label>Scenario JSON (optional)
+        <textarea id="scenario-input" spellcheck="false" rows="4" placeholder='{"schema":"civitas.scenario/v1", ...}'></textarea>
+      </label>
+      <div class="row three">
+        <label>Name <input id="run-name" type="text" placeholder="auto"></label>
+        <label>Seed <input id="run-seed" type="number" placeholder="default"></label>
+        <label>End minute <input id="run-end" type="number" placeholder="default"></label>
+      </div>
+      <div class="row">
+        <label>Backend <select id="run-backend"></select></label>
+        <label class="checkbox"><input id="run-no-checkpoints" type="checkbox"> No checkpoints</label>
+      </div>
+      <div class="actions">
+        <button id="btn-validate" class="ghost">Validate</button>
+        <button id="btn-run" class="primary">Run simulation</button>
+      </div>
+      <div id="run-message" class="message hidden"></div>
+    </section>
+  </aside>
+
+  <main id="main">
+    <div id="empty-state" class="empty-state">
+      <div class="empty-card">
+        <h1>Inspect deterministic city simulations</h1>
+        <p>Pick a run on the left, or load a template and run a new simulation. Runs are executed by the Civitas engine through <code>sim_host</code> and written to the viewer workspace as ordinary run directories that the CLI can replay, resume and compare.</p>
+        <ul>
+          <li><strong>Map</strong> — parcels, road and transit network, services and live agents at the selected simulation time.</li>
+          <li><strong>Timeline</strong> — metric samples, charts and event history at any minute.</li>
+          <li><strong>Inspector</strong> — click any parcel or agent to inspect engine state through the public API.</li>
+          <li><strong>Controls</strong> — resume from the latest checkpoint, branch with policy changes, replay and compare.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="run-view" class="hidden">
+      <header id="run-header">
+        <div class="run-heading">
+          <h1 id="run-title">—</h1>
+          <div id="run-subtitle" class="muted"></div>
+        </div>
+        <div class="run-actions">
+          <button id="btn-resume" class="ghost" title="Resume from the latest checkpoint">Resume…</button>
+          <button id="btn-branch" class="ghost" title="Continue from a checkpoint with modified policies/events">Branch…</button>
+          <button id="btn-replay" class="ghost" title="Re-simulate from recorded project, seed and config">Replay</button>
+          <button id="btn-compare" class="ghost" title="Compare against another run">Compare…</button>
+        </div>
+      </header>
+      <div id="run-badges" class="badges"></div>
+
+      <div id="top-row">
+        <div class="panel map-panel">
+          <div class="panel-head">
+            <h2>Map <span id="map-time" class="muted"></span></h2>
+            <div class="map-controls">
+              <label class="inline"><input type="checkbox" id="toggle-entities" checked> Agents</label>
+              <label class="inline"><input type="checkbox" id="toggle-labels"> Parcel names</label>
+              <label class="inline"><input type="checkbox" id="toggle-services" checked> Services</label>
+              <span id="map-entity-count" class="muted"></span>
+            </div>
+          </div>
+          <div class="map-wrap">
+            <canvas id="map"></canvas>
+            <div id="map-tooltip" class="map-tooltip hidden"></div>
+            <div id="map-legend" class="map-legend"></div>
+          </div>
+        </div>
+        <aside class="panel inspector-panel">
+          <div class="panel-head"><h2>Inspector</h2><button id="btn-clear-inspector" class="ghost small">Clear</button></div>
+          <div id="inspector-body" class="inspector-body"><div class="muted">Click an agent, parcel, node or service on the map.</div></div>
+        </aside>
+      </div>
+
+      <div class="panel timeline-panel">
+        <div class="panel-head">
+          <h2>Timeline</h2>
+          <div class="timeline-controls">
+            <button id="btn-play" class="ghost small">▶ Play</button>
+            <span id="timeline-label" class="mono"></span>
+            <label class="inline">Metric
+              <select id="metric-select"></select>
+            </label>
+          </div>
+        </div>
+        <input id="time-slider" type="range" min="0" max="0" value="0" step="1">
+        <div class="ticks"><span id="tick-start">0</span><span id="tick-end">0</span></div>
+        <canvas id="chart"></canvas>
+      </div>
+
+      <div id="bottom-grid">
+        <div class="panel metrics-panel">
+          <div class="panel-head"><h2>Metrics at <span id="metrics-time" class="mono"></span></h2></div>
+          <div id="metrics-table" class="scroll-body"></div>
+        </div>
+        <div class="panel history-panel">
+          <div class="panel-head"><h2>History <span id="history-count" class="muted"></span></h2>
+            <input id="history-filter" class="small-input" type="text" placeholder="filter type/source…">
+          </div>
+          <div id="history-list" class="scroll-body"></div>
+        </div>
+        <div class="panel logs-panel">
+          <div class="panel-head"><h2>Logs <span id="logs-count" class="muted"></span></h2>
+            <select id="logs-level" class="small-input"><option value="">all levels</option><option value="error">error</option><option value="warn">warn</option><option value="info">info</option><option value="debug">debug</option></select>
+          </div>
+          <div id="logs-list" class="scroll-body"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h2 id="modal-title">Dialog</h2>
+      <button id="modal-close" class="ghost small">Close</button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jakub/Dokumenty/portfolio/Citras/civitas/build/cmake_install.cmake",
+		"/home/jakub/Dokumenty/portfolio/Citras/civitas/build/tests/cmake_install.cmake",
+		"/home/jakub/Dokumenty/portfolio/Citras/civitas/build/benchmarks/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

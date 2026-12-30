@@ -1,0 +1,100 @@
+Start testing: Dec 30 21:26 CET
+----------------------------------------------------------
+1/6 Testing: core
+1/6 Test: core
+Command: "/home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests/civitas_test_core"
+Directory: /home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests
+"core" start time: Dec 30 21:26 CET
+Output:
+----------------------------------------------------------
+PASS core (4078 checks)
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"core" end time: Dec 30 21:26 CET
+"core" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/6 Testing: formats
+2/6 Test: formats
+Command: "/home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests/civitas_test_formats"
+Directory: /home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests
+"formats" start time: Dec 30 21:26 CET
+Output:
+----------------------------------------------------------
+PASS formats (192 checks)
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"formats" end time: Dec 30 21:26 CET
+"formats" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: simulation
+3/6 Test: simulation
+Command: "/home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests/civitas_test_simulation"
+Directory: /home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests
+"simulation" start time: Dec 30 21:26 CET
+Output:
+----------------------------------------------------------
+restore error: checkpoint state hash mismatch: header 0000000000000000000000000000000000000000000000000000000000000000 but body hashes to c2c5a5d76272c66997aa0897b844cc1f56c57ecb28ff7cc917440aff1f80fcec
+PASS simulation (256 checks)
+<end of output>
+Test time =   0.90 sec
+----------------------------------------------------------
+Test Passed.
+"simulation" end time: Dec 30 21:26 CET
+"simulation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/6 Testing: compute
+4/6 Test: compute
+Command: "/home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests/civitas_test_compute"
+Directory: /home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests
+"compute" start time: Dec 30 21:26 CET
+Output:
+----------------------------------------------------------
+PASS compute (659 checks)
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"compute" end time: Dec 30 21:26 CET
+"compute" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/6 Testing: distributed
+5/6 Test: distributed
+Command: "/home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests/civitas_test_distributed"
+Directory: /home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests
+"distributed" start time: Dec 30 21:26 CET
+Output:
+----------------------------------------------------------
+PASS distributed (61 checks)
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"distributed" end time: Dec 30 21:26 CET
+"distributed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/6 Testing: plugins
+6/6 Test: plugins
+Command: "/home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests/civitas_test_plugins"
+Directory: /home/jakub/Dokumenty/portfolio/Citras/civitas/build-clean/tests
+"plugins" start time: Dec 30 21:26 CET
+Output:
+----------------------------------------------------------
+PASS plugins (70 checks)
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"plugins" end time: Dec 30 21:26 CET
+"plugins" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 30 21:26 CET

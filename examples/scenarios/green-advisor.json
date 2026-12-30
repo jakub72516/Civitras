@@ -1,0 +1,26 @@
+{
+  "description": "Raises green infrastructure and schedules a plugin funding event on top of the example plugin city.",
+  "name": "Green Advisor Scenario",
+  "policies": {
+    "congestion_charge": 4.0,
+    "green_infrastructure": 0.2
+  },
+  "scheduled_events": [
+    {
+      "at_minute": 600,
+      "data": {
+        "amount": 0.55
+      },
+      "type": "plugin.green_advisor.funding"
+    },
+    {
+      "at_minute": 1000,
+      "data": {
+        "duration_minutes": 240,
+        "extra_c": 5.0
+      },
+      "type": "environment.heatwave"
+    }
+  ],
+  "schema": "civitas.scenario/v1"
+}

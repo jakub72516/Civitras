@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcivitas_host.a CMakeFiles/civitas_host.dir/apps/common/sim_host.cpp.o
+/usr/bin/ranlib libcivitas_host.a

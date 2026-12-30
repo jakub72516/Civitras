@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 -g -DNDEBUG -Wl,--dependency-file=CMakeFiles/civitas_bench_sim.dir/link.d CMakeFiles/civitas_bench_sim.dir/bench_sim_throughput.cpp.o -o civitas_bench_sim  ../libcivitas_host.a ../libcivitas_distributed.a ../libcivitas_engine.a /usr/lib/libz.so

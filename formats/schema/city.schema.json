@@ -1,0 +1,227 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://civitas.example/schemas/civitas.city/v1.json",
+  "title": "Civitas city project",
+  "description": "Declarative city definition for civitas.city/v1. Validated by the engine's schema layer with field-level diagnostics; this JSON Schema mirrors the authoring contract.",
+  "type": "object",
+  "required": ["schema", "name", "world"],
+  "additionalProperties": true,
+  "properties": {
+    "schema": {
+      "type": "string",
+      "enum": ["civitas.city/v1"],
+      "description": "Missing schema is an error at /schema."
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "description": { "type": "string" },
+    "seed": { "type": "integer", "minimum": 0 },
+    "start_datetime": { "type": "string" },
+    "start_minute_of_day": { "type": "integer", "minimum": 0, "maximum": 1439 },
+    "world": {
+      "type": "object",
+      "required": ["width_m", "height_m"],
+      "additionalProperties": true,
+      "properties": {
+        "width_m": { "type": "number", "exclusiveMinimum": 0, "maximum": 200000 },
+        "height_m": { "type": "number", "exclusiveMinimum": 0, "maximum": 200000 },
+        "car_ownership_rate": { "type": "number", "minimum": 0, "maximum": 1 },
+        "vacancy_rate": { "type": "number", "minimum": 0, "maximum": 1 },
+        "climate": {
+          "type": "object",
+          "additionalProperties": true,
+          "properties": {
+            "base_temperature_c": { "type": "number" },
+            "base_rainfall_mm_per_day": { "type": "number", "minimum": 0 },
+            "base_wind_mps": { "type": "number", "minimum": 0 },
+            "base_cloud_cover": { "type": "number", "minimum": 0, "maximum": 1 },
+            "seasonal_offset_c": { "type": "number" }
+          }
+        }
+      }
+    },
+    "terrain": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "cols": { "type": "integer", "minimum": 1 },
+        "rows": { "type": "integer", "minimum": 1 },
+        "cell_size_m": { "type": "number", "exclusiveMinimum": 0 },
+        "elevation": {
+          "type": "object",
+          "additionalProperties": true,
+          "properties": {
+            "base_m": { "type": "number" },
+            "slope_x": { "type": "number" },
+            "slope_y": { "type": "number" },
+            "hill_amplitude": { "type": "number" },
+            "hill_wavelength_m": { "type": "number" },
+            "noise_amplitude": { "type": "number" },
+            "water_level_m": { "type": "number" }
+          }
+        },
+        "land_cover_default": { "type": "string" },
+        "water_rects": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": { "type": "number" }
+          }
+        },
+        "land_cover_overrides": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["rect", "cover"],
+            "properties": {
+              "rect": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": { "type": "number" }
+              },
+              "cover": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "network": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "x", "y"],
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "signalized": { "type": "boolean" }
+            }
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "from", "to"],
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "from": { "type": "string" },
+              "to": { "type": "string" },
+              "kind": { "type": "string" },
+              "speed_kph": { "type": "number", "exclusiveMinimum": 0 }
+            }
+          }
+        },
+        "transit_lines": { "type": "array" }
+      }
+    },
+    "parcels": {
+      "type": "array",
+      "description": "Missing parcels is a warning (defaults to an empty parcel set), not an error.",
+      "items": {
+        "type": "object",
+        "required": ["id", "zone", "rect"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string" },
+          "zone": {
+            "type": "string",
+            "enum": ["residential", "commercial", "industrial", "mixed", "civic", "park"]
+          },
+          "rect": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": { "type": "number" }
+          },
+          "density": { "type": "number", "minimum": 0 },
+          "floors": { "type": "integer", "minimum": 1 },
+          "units": { "type": "integer", "minimum": 0 },
+          "green_ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+          "jobs": {
+            "type": "object",
+            "additionalProperties": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "services": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "x", "y"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string" },
+          "type": { "type": "string" },
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "capacity": { "type": "integer", "minimum": 0 },
+          "radius_m": { "type": "number", "exclusiveMinimum": 0 },
+          "operating_cost": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "policies": {
+      "type": "object",
+      "additionalProperties": { "type": "number" },
+      "description": "Built-in levers carry bounds (e.g. congestion_charge [0,50], green_infrastructure [0,1], service_funding [0.3,2.0]); out-of-range values fail validation."
+    },
+    "scheduled_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["at_minute", "type"],
+        "properties": {
+          "at_minute": { "type": "integer", "minimum": 0 },
+          "type": { "type": "string", "minLength": 1 },
+          "data": { "type": "object" },
+          "priority": { "type": "integer" }
+        }
+      }
+    },
+    "plugins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "path": { "type": "string" },
+          "optional": { "type": "boolean" },
+          "config": { "type": "object" }
+        }
+      }
+    },
+    "run": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "duration_minutes": { "type": "integer", "exclusiveMinimum": 0 },
+        "metric_every_minutes": { "type": "integer", "minimum": 0 },
+        "snapshot_every_minutes": { "type": "integer", "minimum": 0 },
+        "backend": { "type": "string", "enum": ["cpu", "cuda", "hybrid"] },
+        "cadence": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 },
+          "properties": {
+            "environment": { "type": "integer" },
+            "services": { "type": "integer" },
+            "economy": { "type": "integer" },
+            "mobility": { "type": "integer" },
+            "policies": { "type": "integer" },
+            "population": { "type": "integer" }
+          }
+        }
+      }
+    }
+  }
+}

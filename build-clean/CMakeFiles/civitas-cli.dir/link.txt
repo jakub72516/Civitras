@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 -g -DNDEBUG -Wl,--dependency-file=CMakeFiles/civitas-cli.dir/link.d "CMakeFiles/civitas-cli.dir/apps/civitas-cli/main.cpp.o" -o civitas  libcivitas_host.a libcivitas_distributed.a libcivitas_engine.a /usr/lib/libz.so
