@@ -1,1 +1,0 @@
-/usr/bin/c++ -O2 -g -DNDEBUG -Wl,--dependency-file=CMakeFiles/civitas_test_compute.dir/link.d CMakeFiles/civitas_test_compute.dir/test_compute.cpp.o -o civitas_test_compute  ../libcivitas_engine.a ../libcivitas_distributed.a ../libcivitas_engine.a /usr/lib/libz.so

@@ -1,7 +1,0 @@
-core 1 0.00101851
-formats 1 0.00340538
-simulation 1 0.8957
-compute 1 0.0115657
-distributed 1 0.184058
-plugins 1 0.106868
----
